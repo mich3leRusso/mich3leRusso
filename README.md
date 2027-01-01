@@ -4,7 +4,7 @@
 
 # Michele Russo
 
-> PhD researcher in AI for weather forecasting
+
 
 <p align="center">
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=mich3lerusso"><img src="https://www.gitskins.com/api/section/hero?username=mich3lerusso&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F109308928%3Fu%3D1c5947323a04f02afd2ca3b9a831045b8ea900b9%26v%3D4" alt="" /></a>
