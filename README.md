@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator"><img src="./banner.svg" width="100%" alt="Michele Russo, PhD researcher in AI for weather forecasting and Earth observation" /></a>
+  <a href="https://www.gitskins.com/github-profile-readme-generator"><img src="./banner-linguaggi.svg" width="100%" alt="Michele Russo, PhD researcher in AI for weather forecasting and Earth observation" /></a>
 </p>
 
 ## About me
@@ -24,6 +24,6 @@
 ## Momentum
 
 <table>
-<tr><td align="center"><b>25</b><br/><sub>repos</sub></td><td align="center"><b>2</b><br/><sub>stars</sub></td><td align="center"><b>77</b><br/><sub>contributions</sub></td></tr>
+<tr><td align="center"><b>25</b><br/><sub>repos</sub></td><td align="center"><b>77</b><br/><sub>contributions</sub></td></tr>
 </table>
 
