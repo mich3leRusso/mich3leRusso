@@ -18,7 +18,7 @@
 
 - 📍 Based in **Dublin , Ireland**
 - 🏢 Working at **Met Eireann , University college Dublin**
-- 👥 **5** followers · **5** following
+
 
 *Small, useful work over vague claims.*
 
