@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator"><img src="./banner-linguaggi.svg" width="100%" alt="Michele Russo, PhD researcher in AI for weather forecasting and Earth observation" /></a>
+  <a href="https://www.gitskins.com/github-profile-readme-generator"><img src="./banner-linguaggi (1).svg" width="100%" alt="Michele Russo, PhD researcher in AI for weather forecasting and Earth observation" /></a>
 </p>
 
 ## About me
