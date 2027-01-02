@@ -16,7 +16,7 @@
 
 - 🎓 PhD candidate at **University College Dublin**, in the **AIMSIR** research group, specializing in **AI for weather forecasting**.
 - 🛰️ Training forecasting models on **Sentinel** and **Meteosat** satellite observations fused with **ERA5** reanalysis.
-- 💼 Previously **AI Engineer at Leonardo** in Genoa, working on precipitation nowcasting, SAR sea ice segmentation and multi-agent systems.
+- 💼 Previously **AI Engineer at Leonardo Center of Excellence** in Genoa, working on continual learning, Earth observation, and multi-agent systems.
 - 🧠 Specialized in **Computer Vision**, **Multimodal Sensor Fusion** and **Earth Observation**.
 - 🎖️ MSc in **AI and Robotics** from the University of Padua, 110/110 with honours, with a semester at Ghent University.
 - 🛠️ Software engineering background in Python, C++, Java and MATLAB.
