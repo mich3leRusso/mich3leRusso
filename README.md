@@ -97,14 +97,6 @@
 
 <br/>
 
-<p align="center">
-  <img
-    height="280em"
-    src="https://raw.githubusercontent.com/mich3leRusso/mich3leRusso/output/activity-graph.svg"
-    alt="GitHub Activity Graph"
-    width="100%"
-  />
-</p>
 
 <br/>
 
