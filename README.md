@@ -116,11 +116,6 @@
 
 ---
 
-<h2 align="center">🚀 Featured Projects</h2>
-
-<!-- PROJECTS:START -->
-<p align="center">See my <a href="https://github.com/mich3leRusso?tab=repositories">repositories</a>.</p>
-<!-- PROJECTS:END -->
 
 ---
 
