@@ -3,7 +3,7 @@
 </p>
 
 <h3 align="center">
-  AI Engineer | Earth Observation | Multi-Agent Systems
+  AI Engineer | Earth Observation | Weather forecasting | Multi-Agent Systems 
 </h3>
 
 <p align="center">
