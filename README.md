@@ -109,9 +109,21 @@
 <br/>
 
 <!-- JOINED:START -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Joined%20GitHub-July%2014%2C%202022-011627?style=flat-square&logo=github&logoColor=7fdbca&labelColor=0b2942&color=011627" alt="Joined GitHub July 14, 2022" />
+</p>
 <!-- JOINED:END -->
 
 <!-- ACHIEVEMENTS:START -->
+
+---
+
+<h2 align="center">🏆 Achievements</h2>
+
+<p align="center">
+  <img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="90" alt="Achievement: Pull Shark" />
+</p>
+
 <!-- ACHIEVEMENTS:END -->
 
 ---
