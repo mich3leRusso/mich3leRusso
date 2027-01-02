@@ -71,13 +71,6 @@
 
 <br/>
 
-<p align="center">
-  <img
-    width="500px"
-    src="https://raw.githubusercontent.com/mich3leRusso/mich3leRusso/output/top-langs.svg"
-    alt="Most Used Languages"
-  />
-</p>
 
 <br/>
 
