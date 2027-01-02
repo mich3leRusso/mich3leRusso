@@ -248,19 +248,6 @@
   </a>
 </p>
 
----
-
-<h2 align="center">🐍 Contribution Activity</h2>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mich3leRusso/mich3leRusso/output/snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" alt="Bottom Animation" width="100%" />
-</p>
 
 <h3 align="center">
   Observe the Earth. Forecast the weather. Keep learning.
